@@ -1,0 +1,1 @@
+Penjelasan tentang teknis kerjasama sebagai community partner.
